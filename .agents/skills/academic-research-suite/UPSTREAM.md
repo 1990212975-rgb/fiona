@@ -1,0 +1,1 @@
+Unmodified ARS-Codex skill payload, version 3.24.6, by Cheng-I Wu (Imbad0202). Distributed under CC BY-NC 4.0. See LICENSE. Source: https://github.com/Imbad0202/academic-research-skills-codex/tree/main/skills/academic-research-suite
